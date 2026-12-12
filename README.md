@@ -29,10 +29,10 @@ The assignment fixed the key to `FF FF ... FF` and used the same key in every ro
 
 | File | What it is |
 | --- | --- |
-| `CO_Code.asm` | The full program |
-| `Description.pdf` | The project brief from the course |
-| `Slides.pptx` | Our presentation slides |
+| `AES_8086.asm` | The full program |
+| `Project_Description.pdf` | The project brief from the course |
+| `Presentation_Slides.pptx` | Our presentation slides |
 
 ## Running it
 
-Open `CO_Code.asm` in EMU8086 (or another 8086 emulator), then compile and run it. Type the 32 hex characters when it asks for input.
+Open `AES_8086.asm` in EMU8086 (or another 8086 emulator), then compile and run it. Type the 32 hex characters when it asks for input.
